@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.container {
+  margin: 50px auto;
+  width: 320px;
+}
+
+.puzzle {
+  display: grid;
+  grid-template-columns: repeat(4, 75px);
+  grid-template-rows: repeat(4, 75px);
+  gap: 5px;
+  margin-top: 20px;
+}
+
+.tile {
+  background: #4caf50;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.tile:hover {
+  background: #45a049;
+}
+
+.empty {
+  background: transparent;
+  cursor: default;
+}
